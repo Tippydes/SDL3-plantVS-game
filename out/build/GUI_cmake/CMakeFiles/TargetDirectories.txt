@@ -1,0 +1,3 @@
+C:/study/code/C/SDLproject/newproject/out/build/GUI_cmake/CMakeFiles/SDL_project.dir
+C:/study/code/C/SDLproject/newproject/out/build/GUI_cmake/CMakeFiles/edit_cache.dir
+C:/study/code/C/SDLproject/newproject/out/build/GUI_cmake/CMakeFiles/rebuild_cache.dir
